@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Практикум по физике для туристов</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f7fb;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1d3557, #457b9d);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.1rem;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+
+    .section {
+      background: white;
+      margin-bottom: 25px;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      color: #1d3557;
+      margin-top: 0;
+    }
+
+    .task {
+      border-left: 5px solid #457b9d;
+      padding-left: 15px;
+      margin-bottom: 20px;
+    }
+
+    .answer {
+      background: #eef6ff;
+      padding: 12px;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    details {
+      margin-top: 10px;
+    }
+
+    .qr-block {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .qr-block img {
+      width: 220px;
+      height: 220px;
+      margin-top: 10px;
+    }
+
+    footer {
+      background: #1d3557;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    .hero {
+      font-size: 1.1rem;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Практикум задач по физике для туристов</h1>
+  <p>Проектно-исследовательская работа Коваленко Матвея</p>
+</header>
+
+<div class="container">
+
+  <div class="section">
+    <h2>О проекте</h2>
+    <p class="hero">
+      Этот практикум создан для того, чтобы показать, как физика применяется
+      в реальных туристических ситуациях: во время походов, подъёмов,
+      организации лагеря, движения по маршруту и взаимодействия с природой.
+    </p>
+
+    <ul>
+      <li>Механика</li>
+      <li>Звук</li>
+      <li>Тепловые явления</li>
+      <li>Энергия</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Механика</h2>
+
+    <div class="task">
+      <h3>1.1 Оценка скорости движения группы</h3>
+      <p>
+        Группа прошла 4 км по равнине со скоростью 5 км/ч и 3 км по пересечённой местности
+        со скоростью 3 км/ч.
+      </p>
+      <p><strong>Вопрос:</strong> Определите среднюю скорость движения.</p>
+
+      <details>
+        <summary>Показать ответ</summary>
+        <div class="answer">
+          Средняя скорость ≈ 3.75 км/ч.<br><br>
+          t₁ = 4 / 5 = 0.8 ч<br>
+          t₂ = 3 / 3 = 1 ч<br>
+          Общее время = 1.8 ч<br>
+          Общий путь = 7 км<br>
+          v = 7 / 1.8 ≈ 3.75 км/ч
+        </div>
+      </details>
+    </div>
+
+    <div class="task">
+      <h3>1.2 Подъём рюкзака</h3>
+      <p>
+        Турист поднимает рюкзак массой 25 кг на высоту 1.5 м.
+      </p>
+      <p><strong>Вопрос:</strong> Найдите работу и силу.</p>
+
+      <details>
+        <summary>Показать ответ</summary>
+        <div class="answer">
+          F = mg = 25 × 10 = 250 Н<br>
+          A = mgh = 25 × 10 × 1.5 = 375 Дж
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Звук</h2>
+
+    <div class="task">
+      <h3>2.1 Определение глубины ущелья</h3>
+      <p>
+        Эхо от удара камня вернулось через 3 секунды.
+        Скорость звука — 340 м/с.
+      </p>
+      <p><strong>Вопрос:</strong> Определите глубину ущелья.</p>
+
+      <details>
+        <summary>Показать ответ</summary>
+        <div class="answer">
+          Полный путь звука:<br>
+          S = 340 × 3 = 1020 м<br>
+          Глубина: 1020 / 2 = 510 м
+        </div>
+      </details>
+    </div>
+
+    <div class="task">
+      <h3>2.2 Связь между группами</h3>
+      <p>
+        Звук распространяется со скоростью 340 м/с.
+        Задержка восприятия — 2 секунды.
+      </p>
+      <p><strong>Вопрос:</strong> Найдите максимальное расстояние связи.</p>
+
+      <details>
+        <summary>Показать ответ</summary>
+        <div class="answer">
+          S = vt = 340 × 2 = 680 м
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Тепло</h2>
+
+    <div class="task">
+      <h3>3.1 Температура в горах</h3>
+      <p>
+        У подножия горы температура +20°C.
+        На каждые 1000 м температура падает на 6°C.
+        Высота лагеря — 2500 м.
+      </p>
+      <p><strong>Вопрос:</strong> Найдите температуру в лагере.</p>
+
+      <details>
+        <summary>Показать ответ</summary>
+        <div class="answer">
+          Падение температуры:<br>
+          2.5 × 6 = 15°C<br>
+          Итоговая температура: 20 − 15 = +5°C
+        </div>
+      </details>
+    </div>
+
+    <div class="task">
+      <h3>3.2 Остывание воды</h3>
+      <p>
+        2 кг воды остывают с 85°C до 45°C.
+        c = 4200 Дж/(кг·°C)
+      </p>
+      <p><strong>Вопрос:</strong> Найдите количество теплоты.</p>
+
+      <details>
+        <summary>Показать ответ</summary>
+        <div class="answer">
+          ΔT = 40°C<br>
+          Q = cmΔT<br>
+          Q = 4200 × 2 × 40 = 336000 Дж
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Энергия</h2>
+
+    <div class="task">
+      <h3>4.1 Потенциальная энергия</h3>
+      <p>
+        Турист массой 70 кг находится на высоте 180 м.
+      </p>
+      <p><strong>Вопрос:</strong> Найдите потенциальную энергию.</p>
+
+      <details>
+        <summary>Показать ответ</summary>
+        <div class="answer">
+          Ep = mgh<br>
+          Ep = 70 × 10 × 180 = 126000 Дж
+        </div>
+      </details>
+    </div>
+
+    <div class="task">
+      <h3>4.2 Скорость при спуске</h3>
+      <p>
+        Турист начинает движение с высоты 20 м без начальной скорости.
+      </p>
+      <p><strong>Вопрос:</strong> Найдите скорость внизу.</p>
+
+      <details>
+        <summary>Показать ответ</summary>
+        <div class="answer">
+          v = √(2gh)<br>
+          v = √(2 × 10 × 20) = 20 м/с
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <div class="section qr-block">
+    <h2>QR-код для перехода</h2>
+    <p>
+      После публикации страницы замените ссылку ниже на свою.
+    </p>
+
+    <p><strong>Ссылка:</strong><br>
+      https://cOralUWUprojectschool566.example
+    </p>
+
+    <img
+      src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=https://cOralUWUprojectschool566.example"
+      alt="QR Code"
+    />
+
+    <p>
+      QR-код автоматически откроет страницу практикума.
+    </p>
+  </div>
+
+</div>
+
+<footer>
+  Практикум по физике для туристов • 2026
+</footer>
+
+</body>
+</html>
